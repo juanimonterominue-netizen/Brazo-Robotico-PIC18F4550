@@ -23,13 +23,13 @@ Prototipo funcional de manipulador robótico articulado de cinco grados de liber
 Accionamiento coordinado de las articulaciones y prensión mediante la pinza en prueba funcional:
 
 ![Brazo agarrando y trasladando un objeto](Videos/1.gif)
-<img width="388" height="692" alt="1" src="https://github.com/user-attachments/assets/1a5caa4f-562b-45ba-aea9-77ec8c52d3f4" />
+
 
 ### 2. Sincronización en Tiempo Real con Interfaz de Escritorio (Processing)
 Comunicación bidireccional por USB CDC: el gemelo digital cinemático 2D y el dashboard de telemetría reflejan instantáneamente el movimiento físico del brazo:
 
 ![Sincronización entre el brazo físico y la app de Processing](Videos/2.gif)
-<img width="388" height="692" alt="2" src="https://github.com/user-attachments/assets/5dc2ef99-6965-44c6-b63a-cc0cb889feea" />
+
 
 
 ---
