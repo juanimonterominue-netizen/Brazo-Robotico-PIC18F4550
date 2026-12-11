@@ -91,4 +91,10 @@ Tanto la interfaz inalámbrica BLE como el puerto serie virtual USB CDC comparte
 - **Alumnos:** Acevedo Loyola, Matías Daniel · Montero Minué, Juan Ignacio · Reinoso, Nery Jair
 - **Docentes:** Ing. Bustos, Gustavo Rafael (Titular) · Dr. Ing. Vacca Sisterna, Carlos A. (JTP)
 - **Institución:** Universidad Tecnológica Nacional — Facultad Regional La Rioja (UTN FRLR)
-```[cite: 99, 100, 140, 149, 150, 166]
+
+### Mi participación
+
+**Juan Montero:**
+- Aplicación móvil Android (MIT App Inventor) para controlar el brazo por Bluetooth: joysticks virtuales, control de la pinza y telemetría.
+- Aplicación de escritorio en Processing: comunicación USB CDC, gemelo cinemático 2D y panel de telemetría.
+- Conexionado de algunas partes del hardware.
